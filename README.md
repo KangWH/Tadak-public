@@ -116,13 +116,49 @@ pkill -9 Tadak-macOS
   - 공진청 쿼티
   - 공진청 드보락
   - 공진청 콜맥
-- **라틴**
-  - Qwerty
+
+- **영어**
+  - QWERTY
+  - QWERTY – US – International PC
+  - QWERTY – British
+  - QWERTY – British – PC
   - Dvorak
   - Colemak
   - Colemak-DH
-  - Qwertz
-  - Azerty
+
+- **프랑스어**
+  - AZERTY
+  - AZERTY – France – PC
+  - QWERTY – Canada – CSA
+  - QWERTY – Canada – PC
+  - QWERTZ – Suisse
+  - Bépo
+
+- **독일어**
+  - QWERTZ
+  - QWERTZ – Deutschland – Standard
+  - QWERTZ – Schweiz
+
+- **스페인어**
+  - QWERTY – España
+  - QWERTY – Latinoamerica
+
+- **그리스어**
+  - Ελληνικά
+
+- **러시아어**
+  - Русский
+  - Русский – PC
+  - Русский – QWERTY
+
+- **우크라이나어**
+  - Українська
+  - Українська – Компактна
+  - Українська – стара
+  - Українська – QWERTY
+
+- **몽골어**
+  - Монгол
 
 이외에도 [추가 키보드 데이터](./Keyboards/)를 불러와 사용할 수 있습니다.
 
