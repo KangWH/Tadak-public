@@ -1,1093 +1,262 @@
 {
+  "supportsOldHangul" : true,
+  "outputProcessorData" : {
+    "deleteKeyActions" : {
+      "tier1" : {
+        "secondaryAction" : "syllable",
+        "primaryAction" : "lastInput",
+        "enableReverseConsonantCarry" : false,
+        "decomposePreviousHangulOnPrimaryAction" : false,
+        "decomposePreviousHangulOnSecondaryAction" : false,
+        "preDeletionDetectionMode" : "hangulComposing"
+      },
+      "tier3" : {
+        "secondaryAction" : "lastInputOfLeastSignificantJamo",
+        "primaryAction" : "lastInput",
+        "enableReverseConsonantCarry" : false,
+        "decomposePreviousHangulOnPrimaryAction" : false,
+        "decomposePreviousHangulOnSecondaryAction" : false,
+        "preDeletionDetectionMode" : "hangulComposing"
+      },
+      "tier4" : {
+        "secondaryAction" : "lastInputOfLeastSignificantJamo",
+        "primaryAction" : "lastInput",
+        "enableReverseConsonantCarry" : false,
+        "decomposePreviousHangulOnPrimaryAction" : false,
+        "decomposePreviousHangulOnSecondaryAction" : false,
+        "preDeletionDetectionMode" : "hangulComposing"
+      },
+      "tier2" : {
+        "secondaryAction" : "lastInputOfLeastSignificantJamo",
+        "primaryAction" : "syllable",
+        "enableReverseConsonantCarry" : false,
+        "decomposePreviousHangulOnPrimaryAction" : false,
+        "decomposePreviousHangulOnSecondaryAction" : false,
+        "preDeletionDetectionMode" : "hangulComposing"
+      }
+    },
+    "hangulAutomataRules" : [
+      0,
+      {
+        "expression" : "A|B|C ? 1 : 0",
+        "fallbackState" : 0
+      },
+      1,
+      {
+        "expression" : "A ? (D&&E ? 0 : 1) : B ? (E&&F ? 0 : 1) : C ? 1 : 0",
+        "fallbackState" : 0,
+        "description" : "초성과 중성이 모두 있을 때, 초성이 입력되면 다음 글자로. 중성과 종성이 모두 있을 때, 중성이 입력되면 다음 글자로. 그 외에는 현재 글자에 조합."
+      }
+    ],
+    "composableHangulSyllableString" : "#H",
+    "doNotApplyFinalConversion" : false,
+    "jamoCompositionRules" : {
+      "vowel" : [
+        {
+          "operandA" : 64,
+          "operandB" : 73
+        },
+        71,
+        {
+          "operandA" : 43,
+          "operandB" : 73
+        },
+        52,
+        {
+          "operandA" : 21,
+          "operandB" : 1
+        },
+        22,
+        {
+          "operandA" : 21,
+          "operandB" : 5
+        },
+        23,
+        {
+          "operandA" : 43,
+          "operandB" : 11
+        },
+        46,
+        {
+          "operandA" : 5,
+          "operandB" : 5
+        },
+        10,
+        {
+          "operandA" : 21,
+          "operandB" : 73
+        },
+        33,
+        {
+          "operandA" : 15,
+          "operandB" : 15
+        },
+        20,
+        {
+          "operandA" : 43,
+          "operandB" : 15
+        },
+        48
+      ],
+      "trailing" : [
+        {
+          "operandA" : 36,
+          "operandB" : 86
+        },
+        51,
+        {
+          "operandA" : 109,
+          "operandB" : 109
+        },
+        118,
+        {
+          "operandA" : 70,
+          "operandB" : 70
+        },
+        24,
+        {
+          "operandA" : 1,
+          "operandB" : 1
+        },
+        2,
+        {
+          "operandA" : 138,
+          "operandB" : 138
+        },
+        185,
+        {
+          "operandA" : 36,
+          "operandB" : 70
+        },
+        47,
+        {
+          "operandA" : 36,
+          "operandB" : 1
+        },
+        37,
+        {
+          "operandA" : 86,
+          "operandB" : 109
+        },
+        94,
+        {
+          "operandA" : 161,
+          "operandB" : 161
+        },
+        171,
+        {
+          "operandA" : 36,
+          "operandB" : 109
+        },
+        58,
+        {
+          "operandA" : 36,
+          "operandB" : 138
+        },
+        66,
+        {
+          "operandA" : 1,
+          "operandB" : 109
+        },
+        7,
+        {
+          "operandA" : 86,
+          "operandB" : 86
+        },
+        179,
+        {
+          "operandA" : 12,
+          "operandB" : 161
+        },
+        20,
+        {
+          "operandA" : 36,
+          "operandB" : 12
+        },
+        64,
+        {
+          "operandA" : 12,
+          "operandB" : 12
+        },
+        177,
+        {
+          "operandA" : 51,
+          "operandB" : 86
+        },
+        65,
+        {
+          "operandA" : 12,
+          "operandB" : 138
+        },
+        23,
+        {
+          "operandA" : 36,
+          "operandB" : 36
+        },
+        176
+      ],
+      "leading" : [
+        {
+          "operandA" : 109,
+          "operandB" : 109
+        },
+        118,
+        {
+          "operandA" : 24,
+          "operandB" : 24
+        },
+        26,
+        {
+          "operandA" : 86,
+          "operandB" : 86
+        },
+        93,
+        {
+          "operandA" : 1,
+          "operandB" : 1
+        },
+        2,
+        {
+          "operandA" : 161,
+          "operandB" : 161
+        },
+        165
+      ]
+    },
+    "composableHangulSyllableRange" : "any",
+    "regardCurrentStateAsZeroWhenCompositionFailed" : false,
+    "shareLeadingAndTrailingRulesForJamoComposition" : false,
+    "hangulSyllableConversionByExpressionMethod" : "none",
+    "shareLeadingAndTrailingRulesForVirtualJamo" : false,
+    "showTrailingAsLeading" : false,
+    "conversionTargetForwardingMethod" : "none"
+  },
   "metadata" : {
-    "formatVersion" : 1,
-    "author" : "Navilera",
+    "copyrightInfo" : "본 키보드 데이터는 GPL-3.0 라이선스를 따릅니다.\nhttps:\/\/github.com\/navilera\/318Na_HangulKeyboard?tab=GPL-3.0-1-ov-file",
     "dataVersion" : 20190423,
     "description" : "Navilera 님이 개발하신 세벌식 318Na 배열입니다.\n\nmacOS 기본 한글 입력기와 동일하게, option 키와 문자 키를 함께 눌러 Qwerty 배열의 로마자와 기호를 입력할 수 있습니다.",
-    "id" : "threeSet318Na",
-    "copyrightInfo" : "본 키보드 데이터는 GPL-3.0 라이선스를 따릅니다.\nhttps:\/\/github.com\/navilera\/318Na_HangulKeyboard?tab=GPL-3.0-1-ov-file",
-    "category" : "threeSet",
+    "bcp47Tag" : "ko",
     "name" : "318Na",
+    "id" : "threeSet318Na",
+    "formatVersion" : 1,
+    "author" : "Navilera",
+    "category" : "threeSet",
+    "url" : "https:\/\/github.com\/navilera\/318Na_HangulKeyboard",
     "tags" : [
       "갈마들이"
-    ],
-    "url" : "https:\/\/github.com\/navilera\/318Na_HangulKeyboard"
+    ]
   },
   "inputProcessorLevel" : "basic",
-  "supportsOldHangul" : true,
+  "outputProcessorLevel" : "basic",
   "inputProcessorData" : {
-    "hangulCompositionPreservingMode" : "never",
-    "supportsPad" : true,
-    "allowAssigningToHangulCompositionStateVariable" : false,
-    "virtualKeyboardType" : "default",
-    "largePadKeyboardData" : [
-      [
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 50,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 50,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 18,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 18,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 19,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 19,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 20,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 20,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 21,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 21,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 23,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 23,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 22,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 22,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 26,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 26,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 28,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 28,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 25,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 25,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 29,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 29,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 27,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 27,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 24,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 24,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "width" : 1.5,
-          "keyData" : {
-            "kind" : "specialKey",
-            "special" : {
-              "delete" : {
-
-              }
-            }
-          }
-        }
-      ],
-      [
-        {
-          "width" : 1.5,
-          "keyData" : {
-            "kind" : "specialKey",
-            "special" : {
-              "tab" : {
-
-              }
-            }
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 33,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 33,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 30,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 30,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 42,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 42,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        }
-      ],
-      [
-        {
-          "width" : 1.75,
-          "keyData" : {
-            "kind" : "specialKey",
-            "special" : {
-              "caps" : {
-
-              }
-            }
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 41,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 41,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 39,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 39,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "width" : 1.75,
-          "keyData" : {
-            "kind" : "specialKey",
-            "special" : {
-              "return" : {
-
-              }
-            }
-          }
-        }
-      ],
-      [
-        {
-          "width" : 2.25,
-          "keyData" : {
-            "kind" : "specialKey",
-            "special" : {
-              "shift" : {
-
-              }
-            }
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 43,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 43,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 47,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 47,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "keyData" : {
-            "shift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 44,
-                  "modifierFlags" : 2
-                }
-              }
-            },
-            "noshift" : {
-              "mapped" : {
-                "_0" : {
-                  "keyCode" : 44,
-                  "modifierFlags" : 0
-                }
-              }
-            },
-            "kind" : "regularKey"
-          }
-        },
-        {
-          "width" : 2.25,
-          "keyData" : {
-            "kind" : "specialKey",
-            "special" : {
-              "shift" : {
-
-              }
-            }
-          }
-        }
-      ],
-      [
-
-      ]
-    ],
-    "supportsLargePad" : true,
+    "postfixExpression" : "0",
+    "supportsMac" : true,
+    "padKeyFlickMode" : "symbol",
     "useRandomNumber" : false,
+    "saveConcurrentHangulInputTime" : false,
+    "supportsMiniPad" : true,
+    "hangulCompositionPreservingMode" : "never",
+    "miniPadKeyFlickMode" : "symbol",
     "phoneKeyboardData" : [
       [
         {
@@ -1095,16 +264,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 12
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 12
                 }
               }
             },
@@ -1116,16 +290,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 13
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 13
                 }
               }
             },
@@ -1137,16 +316,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 14
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 14
                 }
               }
             },
@@ -1158,16 +342,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 15
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 15
                 }
               }
             },
@@ -1179,16 +368,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 17
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 17
                 }
               }
             },
@@ -1200,16 +394,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 16
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 16
                 }
               }
             },
@@ -1221,16 +420,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 32
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 32
                 }
               }
             },
@@ -1242,16 +446,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 34
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 34
                 }
               }
             },
@@ -1263,16 +472,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 31
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 31
                 }
               }
             },
@@ -1284,16 +498,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 35
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 35
                 }
               }
             },
@@ -1307,16 +526,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 0
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 0
                 }
               }
             },
@@ -1328,16 +552,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 1
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 1
                 }
               }
             },
@@ -1349,16 +578,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 2
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 2
                 }
               }
             },
@@ -1370,16 +604,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 3
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 3
                 }
               }
             },
@@ -1391,16 +630,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 5
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 5
                 }
               }
             },
@@ -1412,16 +656,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 4
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 4
                 }
               }
             },
@@ -1433,16 +682,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 38
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 38
                 }
               }
             },
@@ -1454,16 +708,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 40
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 40
                 }
               }
             },
@@ -1475,16 +734,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 37
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 37
                 }
               }
             },
@@ -1496,9 +760,14 @@
             "entry" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 41,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 41
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "kind" : "regularKey"
@@ -1509,12 +778,12 @@
         {
           "width" : 1.3,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "shift" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         },
         {
@@ -1528,16 +797,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 6
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 6
                 }
               }
             },
@@ -1549,16 +823,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 7
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 7
                 }
               }
             },
@@ -1570,16 +849,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 8
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 8
                 }
               }
             },
@@ -1591,16 +875,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 9
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 9
                 }
               }
             },
@@ -1612,16 +901,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 11
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 11
                 }
               }
             },
@@ -1633,16 +927,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 45
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 45
                 }
               }
             },
@@ -1654,16 +953,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 46
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 46
                 }
               }
             },
@@ -1679,12 +983,12 @@
         {
           "width" : 1.3,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "delete" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         }
       ],
@@ -1692,18 +996,21 @@
 
       ]
     ],
-    "expressionOnCompositionEnd" : "0",
+    "setNonHangulStateToVariable" : false,
+    "spaceKeyLabel" : "한",
+    "expressionOnFocusChange" : "0",
+    "virtualKeyboardType" : "default",
     "padKeyboardData" : [
       [
         {
           "width" : 1.25,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "tab" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         },
         {
@@ -1711,16 +1018,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 12
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 12
                 }
               }
             },
@@ -1732,16 +1044,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 13
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 13
                 }
               }
             },
@@ -1753,16 +1070,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 14
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 14
                 }
               }
             },
@@ -1774,16 +1096,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 15
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 15
                 }
               }
             },
@@ -1795,16 +1122,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 17
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 17
                 }
               }
             },
@@ -1816,16 +1148,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 16
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 16
                 }
               }
             },
@@ -1837,16 +1174,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 32
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 32
                 }
               }
             },
@@ -1858,16 +1200,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 34
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 34
                 }
               }
             },
@@ -1879,16 +1226,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 31
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 31
                 }
               }
             },
@@ -1900,16 +1252,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 35
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 35
                 }
               }
             },
@@ -1919,12 +1276,12 @@
         {
           "width" : 1.25,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "delete" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         }
       ],
@@ -1932,12 +1289,12 @@
         {
           "width" : 1.5,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "caps" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         },
         {
@@ -1945,16 +1302,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 0
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 0
                 }
               }
             },
@@ -1966,16 +1328,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 1
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 1
                 }
               }
             },
@@ -1987,16 +1354,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 2
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 2
                 }
               }
             },
@@ -2008,16 +1380,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 3
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 3
                 }
               }
             },
@@ -2029,16 +1406,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 5
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 5
                 }
               }
             },
@@ -2050,16 +1432,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 4
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 4
                 }
               }
             },
@@ -2071,16 +1458,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 38
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 38
                 }
               }
             },
@@ -2092,16 +1484,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 40
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 40
                 }
               }
             },
@@ -2113,16 +1510,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 37
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 37
                 }
               }
             },
@@ -2134,9 +1536,14 @@
             "entry" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 41,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 41
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "kind" : "regularKey"
@@ -2144,12 +1551,12 @@
         },
         {
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "return" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         }
       ],
@@ -2157,12 +1564,12 @@
         {
           "width" : 2,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "shift" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         },
         {
@@ -2170,16 +1577,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 6
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 6
                 }
               }
             },
@@ -2191,16 +1603,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 7
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 7
                 }
               }
             },
@@ -2212,16 +1629,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 8
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 8
                 }
               }
             },
@@ -2233,16 +1655,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 9
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 9
                 }
               }
             },
@@ -2254,16 +1681,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 11
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 11
                 }
               }
             },
@@ -2275,16 +1707,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 45
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 45
                 }
               }
             },
@@ -2296,16 +1733,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 46
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 46
                 }
               }
             },
@@ -2317,6 +1759,11 @@
             "shift" : {
               "punctuation" : {
                 "_0" : "!"
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
@@ -2334,6 +1781,11 @@
                 "_0" : "?"
               }
             },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
             "noshift" : {
               "punctuation" : {
                 "_0" : "."
@@ -2345,12 +1797,12 @@
         {
           "width" : 1.5,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "shift" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         }
       ],
@@ -2358,16 +1810,10 @@
 
       ]
     ],
-    "expressionOnInputStop" : "0",
-    "supportsMiniPad" : true,
-    "narrowNumberRowOnLargePad" : true,
-    "supportsMac" : true,
-    "expressionForBasicKeys" : "0",
-    "layoutName" : "318Na",
-    "setNonHangulStateToVariable" : false,
+    "largePadKeyFlickMode" : "shiftOrSymbol",
     "prefixExpression" : "0",
     "supportsPhone" : true,
-    "saveConcurrentHangulInputTime" : false,
+    "allowAssigningToHangulCompositionStateVariable" : false,
     "miniPadKeyboardData" : [
       [
         {
@@ -2375,16 +1821,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 12
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 12,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 12
                 }
               }
             },
@@ -2396,16 +1847,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 13
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 13,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 13
                 }
               }
             },
@@ -2417,16 +1873,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 14
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 14,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 14
                 }
               }
             },
@@ -2438,16 +1899,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 15
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 15,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 15
                 }
               }
             },
@@ -2459,16 +1925,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 17
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 17,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 17
                 }
               }
             },
@@ -2480,16 +1951,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 16
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 16,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 16
                 }
               }
             },
@@ -2501,16 +1977,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 32
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 32,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 32
                 }
               }
             },
@@ -2522,16 +2003,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 34
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 34,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 34
                 }
               }
             },
@@ -2543,16 +2029,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 31
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 31,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 31
                 }
               }
             },
@@ -2564,16 +2055,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 35
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 35,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 35
                 }
               }
             },
@@ -2583,12 +2079,12 @@
         {
           "width" : 1.25,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "delete" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         }
       ],
@@ -2604,16 +2100,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 0
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 0,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 0
                 }
               }
             },
@@ -2625,16 +2126,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 1
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 1,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 1
                 }
               }
             },
@@ -2646,16 +2152,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 2
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 2,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 2
                 }
               }
             },
@@ -2667,16 +2178,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 3
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 3,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 3
                 }
               }
             },
@@ -2688,16 +2204,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 5
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 5,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 5
                 }
               }
             },
@@ -2709,16 +2230,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 4
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 4,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 4
                 }
               }
             },
@@ -2730,16 +2256,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 38
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 38,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 38
                 }
               }
             },
@@ -2751,16 +2282,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 40
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 40,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 40
                 }
               }
             },
@@ -2772,16 +2308,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 37
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 37,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 37
                 }
               }
             },
@@ -2793,9 +2334,14 @@
             "entry" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 41,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 41
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "kind" : "regularKey"
@@ -2803,24 +2349,24 @@
         },
         {
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "return" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         }
       ],
       [
         {
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "shift" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         },
         {
@@ -2828,16 +2374,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 6
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 6,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 6
                 }
               }
             },
@@ -2849,16 +2400,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 7
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 7,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 7
                 }
               }
             },
@@ -2870,16 +2426,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 8
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 8,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 8
                 }
               }
             },
@@ -2891,16 +2452,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 9
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 9,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 9
                 }
               }
             },
@@ -2912,16 +2478,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 11
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 11,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 11
                 }
               }
             },
@@ -2933,16 +2504,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 45
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 45,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 45
                 }
               }
             },
@@ -2954,16 +2530,21 @@
             "shift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 2
+                  "modifierFlags" : 2,
+                  "keyCode" : 46
                 }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
               "mapped" : {
                 "_0" : {
-                  "keyCode" : 46,
-                  "modifierFlags" : 0
+                  "modifierFlags" : 0,
+                  "keyCode" : 46
                 }
               }
             },
@@ -2975,6 +2556,11 @@
             "shift" : {
               "punctuation" : {
                 "_0" : "!"
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
               }
             },
             "noshift" : {
@@ -2992,6 +2578,11 @@
                 "_0" : "?"
               }
             },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
             "noshift" : {
               "punctuation" : {
                 "_0" : "."
@@ -3003,12 +2594,12 @@
         {
           "width" : 1.25,
           "keyData" : {
-            "kind" : "specialKey",
             "special" : {
               "shift" : {
 
               }
-            }
+            },
+            "kind" : "specialKey"
           }
         }
       ],
@@ -3016,104 +2607,23 @@
 
       ]
     ],
-    "expressionForAdvancedKeys" : "0",
-    "postfixExpression" : "0",
+    "layoutName" : "318Na",
+    "narrowNumberRowOnLargePad" : true,
+    "isSpecialLayout" : false,
     "physicalKeyboardData" : [
       {
-        "keyCode" : 34,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != N_ && F != R_ && F != Q_ ? H3|_Q : H3|_H",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != N_ && F != R_ && F != Q_ ? H3|YA : H3|_Q"
-      },
-      {
-        "keyCode" : 5,
+        "keyCode" : 40,
         "modifierFlags" : 4
       },
       {
-        "actionExpression" : "'g'"
-      },
-      {
-        "keyCode" : 14,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'e'"
-      },
-      {
-        "keyCode" : 17,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|SS"
+        "actionExpression" : "'k'"
       },
       {
         "keyCode" : 46,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'m'"
-      },
-      {
-        "keyCode" : 28,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'8'"
-      },
-      {
-        "keyCode" : 18,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "!",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'!'"
-      },
-      {
-        "keyCode" : 24,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'='"
-      },
-      {
-        "keyCode" : 5,
         "modifierFlags" : 6
       },
       {
-        "actionExpression" : "'G'"
-      },
-      {
-        "keyCode" : 31,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "H3|YAE",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|AE"
-      },
-      {
-        "keyCode" : 6,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'z'"
-      },
-      {
-        "keyCode" : 25,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'('"
+        "actionExpression" : "'M'"
       },
       {
         "keyCode" : 11,
@@ -3123,29 +2633,374 @@
         "actionExpression" : "'b'"
       },
       {
+        "keyCode" : 29,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "')'"
+      },
+      {
+        "keyCode" : 37,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|I_"
+      },
+      {
+        "keyCode" : 50,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'~'",
+        "labelData" : {
+          "fixedLabel" : "~",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 17,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|SS"
+      },
+      {
+        "keyCode" : 41,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "';'"
+      },
+      {
+        "keyCode" : 41,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "':'",
+        "labelData" : {
+          "fixedLabel" : ":",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 42,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'|'",
+        "labelData" : {
+          "fixedLabel" : "|",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 0,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|M_"
+      },
+      {
+        "keyCode" : 39,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "''",
+        "labelData" : {
+          "fixedLabel" : "'",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 32,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'U'"
+      },
+      {
+        "keyCode" : 28,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'*'",
+        "labelData" : {
+          "fixedLabel" : "*",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 25,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'9'"
+      },
+      {
+        "keyCode" : 46,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'m'"
+      },
+      {
+        "keyCode" : 2,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'D'"
+      },
+      {
+        "keyCode" : 23,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'%'",
+        "labelData" : {
+          "fixedLabel" : "%",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 13,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'w'"
+      },
+      {
+        "keyCode" : 8,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|C_"
+      },
+      {
+        "keyCode" : 5,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|H_"
+      },
+      {
+        "keyCode" : 12,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'q'"
+      },
+      {
+        "keyCode" : 1,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'s'"
+      },
+      {
+        "keyCode" : 15,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'R'"
+      },
+      {
+        "keyCode" : 2,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'d'"
+      },
+      {
+        "keyCode" : 18,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'1'",
+        "labelData" : {
+          "fixedLabel" : "1",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
         "keyCode" : 10,
         "modifierFlags" : 0
       },
       {
+        "actionExpression" : "'§'",
         "labelData" : {
           "fixedLabel" : "§",
           "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'§'"
+        }
       },
       {
-        "keyCode" : 4,
+        "keyCode" : 29,
         "modifierFlags" : 2
       },
       {
-        "actionExpression" : "H3|_NH"
+        "actionExpression" : "')'",
+        "labelData" : {
+          "fixedLabel" : ")",
+          "fixedLabelType" : "normal"
+        }
       },
       {
-        "keyCode" : 7,
+        "keyCode" : 29,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'0'",
+        "labelData" : {
+          "fixedLabel" : "0",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 28,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'8'"
+      },
+      {
+        "keyCode" : 22,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'6'"
+      },
+      {
+        "keyCode" : 39,
         "modifierFlags" : 2
       },
       {
-        "actionExpression" : "H3|T_"
+        "actionExpression" : "'\"'",
+        "labelData" : {
+          "fixedLabel" : "\"",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 93,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'¥'",
+        "labelData" : {
+          "fixedLabel" : "¥",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 43,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'<'",
+        "labelData" : {
+          "fixedLabel" : "<",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 18,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'!'"
+      },
+      {
+        "keyCode" : 23,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'5'",
+        "labelData" : {
+          "fixedLabel" : "5",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 12,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'Q'"
+      },
+      {
+        "keyCode" : 27,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'_'",
+        "labelData" : {
+          "fixedLabel" : "_",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 38,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'j'"
+      },
+      {
+        "keyCode" : 30,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'}'",
+        "labelData" : {
+          "fixedLabel" : "}",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 50,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'`'",
+        "labelData" : {
+          "fixedLabel" : "`",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 21,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'4'",
+        "labelData" : {
+          "fixedLabel" : "4",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 39,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "''"
+      },
+      {
+        "keyCode" : 5,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'G'"
+      },
+      {
+        "keyCode" : 22,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'^'",
+        "labelData" : {
+          "fixedLabel" : "^",
+          "fixedLabelType" : "normal"
+        }
       },
       {
         "keyCode" : 11,
@@ -3155,6 +3010,102 @@
         "actionExpression" : "'B'"
       },
       {
+        "keyCode" : 33,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'['"
+      },
+      {
+        "keyCode" : 43,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'<'"
+      },
+      {
+        "keyCode" : 15,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|G_",
+        "labelData" : {
+          "supplementaryExpression" : "H3|GG",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 13,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|J_",
+        "labelData" : {
+          "supplementaryExpression" : "H3|JJ",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 18,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'1'"
+      },
+      {
+        "keyCode" : 0,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'a'"
+      },
+      {
+        "keyCode" : 38,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|_BS"
+      },
+      {
+        "keyCode" : 21,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'$'"
+      },
+      {
+        "keyCode" : 93,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'|'",
+        "labelData" : {
+          "fixedLabel" : "|",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 35,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'P'"
+      },
+      {
+        "keyCode" : 8,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'c'"
+      },
+      {
+        "keyCode" : 29,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'0'"
+      },
+      {
         "keyCode" : 26,
         "modifierFlags" : 4
       },
@@ -3162,33 +3113,615 @@
         "actionExpression" : "'7'"
       },
       {
-        "keyCode" : 27,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'-'"
-      },
-      {
-        "keyCode" : 43,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : ",",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "','"
-      },
-      {
-        "keyCode" : 24,
+        "keyCode" : 35,
         "modifierFlags" : 2
       },
       {
+        "actionExpression" : "H3|YE"
+      },
+      {
+        "keyCode" : 31,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|YAE"
+      },
+      {
+        "keyCode" : 18,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'!'",
         "labelData" : {
-          "fixedLabel" : "+",
+          "fixedLabel" : "!",
           "fixedLabelType" : "normal"
-        },
+        }
+      },
+      {
+        "keyCode" : 27,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'-'",
+        "labelData" : {
+          "fixedLabel" : "-",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 41,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|_J",
+        "labelData" : {
+          "supplementaryExpression" : "H3|_C",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 7,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|T_"
+      },
+      {
+        "keyCode" : 35,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'p'"
+      },
+      {
+        "keyCode" : 31,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|AE",
+        "labelData" : {
+          "supplementaryExpression" : "H3|YAE",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 33,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'['",
+        "labelData" : {
+          "fixedLabel" : "[",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 32,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|YEO : H3|_S",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|_S : H3|_SS",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 6,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'z'"
+      },
+      {
+        "keyCode" : 9,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'V'"
+      },
+      {
+        "keyCode" : 24,
+        "modifierFlags" : 6
+      },
+      {
         "actionExpression" : "'+'"
+      },
+      {
+        "keyCode" : 20,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'3'",
+        "labelData" : {
+          "fixedLabel" : "3",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 30,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "']'"
+      },
+      {
+        "keyCode" : 0,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|M_"
+      },
+      {
+        "keyCode" : 9,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'v'"
+      },
+      {
+        "keyCode" : 14,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|D_",
+        "labelData" : {
+          "supplementaryExpression" : "H3|DD",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 2,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|Q_"
+      },
+      {
+        "keyCode" : 50,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'`'"
+      },
+      {
+        "keyCode" : 44,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'?'"
+      },
+      {
+        "keyCode" : 11,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "!E || F && F != R_ && F != RB && F != B_ ? H3|YU : H3|_B",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != R_ && F != RB && F != B_ ? H3|_B : H3|_P",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 4,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'h'"
+      },
+      {
+        "keyCode" : 94,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'_'",
+        "labelData" : {
+          "fixedLabel" : "_",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 6,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|K_"
+      },
+      {
+        "keyCode" : 39,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'\"'"
+      },
+      {
+        "keyCode" : 32,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|YEO : H3|_S",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|_S : H3|_SS",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 30,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'}'"
+      },
+      {
+        "keyCode" : 4,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'H'"
+      },
+      {
+        "keyCode" : 24,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'='",
+        "labelData" : {
+          "fixedLabel" : "=",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 43,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "','"
+      },
+      {
+        "keyCode" : 7,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|T_"
+      },
+      {
+        "keyCode" : 22,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'6'",
+        "labelData" : {
+          "fixedLabel" : "6",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 46,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|_RM"
+      },
+      {
+        "keyCode" : 17,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'t'"
+      },
+      {
+        "keyCode" : 26,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'&'",
+        "labelData" : {
+          "fixedLabel" : "&",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 42,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'\\'"
+      },
+      {
+        "keyCode" : 45,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "!E || F && F != R_ ? H3|U_ : H3|_R",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != R_ ? H3|_R : H3|_K",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 35,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|E_",
+        "labelData" : {
+          "supplementaryExpression" : "H3|YE",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 1,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'S'"
+      },
+      {
+        "keyCode" : 1,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|N_"
+      },
+      {
+        "keyCode" : 3,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'f'"
+      },
+      {
+        "keyCode" : 5,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'g'"
+      },
+      {
+        "keyCode" : 10,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'±'",
+        "labelData" : {
+          "fixedLabel" : "±",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 25,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'('",
+        "labelData" : {
+          "fixedLabel" : "(",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 19,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'2'"
+      },
+      {
+        "keyCode" : 25,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'9'",
+        "labelData" : {
+          "fixedLabel" : "9",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 12,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|BB"
+      },
+      {
+        "keyCode" : 45,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'N'"
+      },
+      {
+        "keyCode" : 40,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|A_"
+      },
+      {
+        "keyCode" : 46,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "!E || F && F != R_ && F != M_ ? H3|EU : H3|_M",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != R_ && F != M_ ? H3|_M : H3|_D",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 37,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|_NJ"
+      },
+      {
+        "keyCode" : 40,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|_RG"
+      },
+      {
+        "keyCode" : 19,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'2'",
+        "labelData" : {
+          "fixedLabel" : "2",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 12,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|B_",
+        "labelData" : {
+          "supplementaryExpression" : "H3|BB",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 50,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'~'"
+      },
+      {
+        "keyCode" : 37,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'L'"
+      },
+      {
+        "keyCode" : 13,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|JJ"
+      },
+      {
+        "keyCode" : 31,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'O'"
+      },
+      {
+        "keyCode" : 21,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'4'"
+      },
+      {
+        "keyCode" : 8,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'C'"
+      },
+      {
+        "keyCode" : 38,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'J'"
+      },
+      {
+        "keyCode" : 34,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|_RH",
+        "labelData" : {
+          "fixedLabel" : "ㅑ",
+          "fixedLabelType" : "twoSetVowel"
+        }
+      },
+      {
+        "keyCode" : 14,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'E'"
+      },
+      {
+        "keyCode" : 16,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "!E || F && F != G_ && F != R_ ? H3|YO : H3|_G",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != G_ && F != R_ ? H3|_G : H3|_GG",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 5,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|H_"
+      },
+      {
+        "keyCode" : 94,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'_'",
+        "labelData" : {
+          "fixedLabel" : "_",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 22,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'^'"
+      },
+      {
+        "keyCode" : 24,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'='"
+      },
+      {
+        "keyCode" : 9,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|P_"
+      },
+      {
+        "keyCode" : 23,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'5'"
+      },
+      {
+        "keyCode" : 47,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'>'"
+      },
+      {
+        "keyCode" : 11,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|_RB"
       },
       {
         "keyCode" : 16,
@@ -3205,276 +3738,44 @@
         "actionExpression" : "'X'"
       },
       {
-        "keyCode" : 50,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "`",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'`'"
-      },
-      {
-        "keyCode" : 4,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'H'"
-      },
-      {
-        "keyCode" : 50,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "~",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'~'"
-      },
-      {
-        "keyCode" : 23,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'%'"
-      },
-      {
-        "keyCode" : 1,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'S'"
-      },
-      {
-        "keyCode" : 40,
+        "keyCode" : 27,
         "modifierFlags" : 4
       },
       {
-        "actionExpression" : "'k'"
-      },
-      {
-        "keyCode" : 15,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'r'"
-      },
-      {
-        "keyCode" : 41,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "';'"
-      },
-      {
-        "keyCode" : 33,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "{",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'{'"
-      },
-      {
-        "keyCode" : 6,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|K_"
-      },
-      {
-        "keyCode" : 8,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'C'"
-      },
-      {
-        "keyCode" : 19,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "2",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'2'"
-      },
-      {
-        "keyCode" : 2,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|Q_"
-      },
-      {
-        "keyCode" : 47,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : ">",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'>'"
+        "actionExpression" : "'-'"
       },
       {
         "keyCode" : 43,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'<'"
-      },
-      {
-        "keyCode" : 33,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'{'"
-      },
-      {
-        "keyCode" : 8,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'c'"
-      },
-      {
-        "keyCode" : 21,
         "modifierFlags" : 0
       },
       {
+        "actionExpression" : "','",
         "labelData" : {
-          "fixedLabel" : "4",
+          "fixedLabel" : ",",
           "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'4'"
-      },
-      {
-        "keyCode" : 26,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'&'"
-      },
-      {
-        "keyCode" : 22,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "^",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'^'"
+        }
       },
       {
         "keyCode" : 44,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'?'"
-      },
-      {
-        "keyCode" : 14,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'E'"
-      },
-      {
-        "keyCode" : 45,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'N'"
-      },
-      {
-        "keyCode" : 14,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "H3|DD",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|D_"
-      },
-      {
-        "keyCode" : 47,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : ".",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'.'"
-      },
-      {
-        "keyCode" : 0,
         "modifierFlags" : 2
       },
       {
-        "actionExpression" : "H3|M_"
-      },
-      {
-        "keyCode" : 32,
-        "modifierFlags" : 0
-      },
-      {
+        "actionExpression" : "'?'",
         "labelData" : {
-          "supplementaryExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|_S : H3|_SS",
+          "fixedLabel" : "?",
           "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|YEO : H3|_S"
+        }
       },
       {
         "keyCode" : 42,
         "modifierFlags" : 0
       },
       {
+        "actionExpression" : "'\\'",
         "labelData" : {
           "fixedLabel" : "\\",
           "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'\\'"
-      },
-      {
-        "keyCode" : 3,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'F'"
-      },
-      {
-        "keyCode" : 12,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "H3|BB",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|B_"
-      },
-      {
-        "keyCode" : 33,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'['"
-      },
-      {
-        "keyCode" : 42,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'\\'"
+        }
       },
       {
         "keyCode" : 0,
@@ -3484,123 +3785,6 @@
         "actionExpression" : "'A'"
       },
       {
-        "keyCode" : 41,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "H3|_C",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|_J"
-      },
-      {
-        "keyCode" : 35,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'P'"
-      },
-      {
-        "keyCode" : 38,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'J'"
-      },
-      {
-        "keyCode" : 3,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|R_"
-      },
-      {
-        "keyCode" : 21,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'$'"
-      },
-      {
-        "keyCode" : 30,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "']'"
-      },
-      {
-        "keyCode" : 22,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'6'"
-      },
-      {
-        "keyCode" : 9,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'v'"
-      },
-      {
-        "keyCode" : 39,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'\"'"
-      },
-      {
-        "keyCode" : 34,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "ㅑ",
-          "fixedLabelType" : "twoSetVowel"
-        },
-        "actionExpression" : "H3|_RH"
-      },
-      {
-        "keyCode" : 2,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|Q_"
-      },
-      {
-        "keyCode" : 37,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|I_"
-      },
-      {
-        "keyCode" : 13,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'W'"
-      },
-      {
-        "keyCode" : 43,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "','"
-      },
-      {
-        "keyCode" : 29,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "0",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'0'"
-      },
-      {
         "keyCode" : 32,
         "modifierFlags" : 4
       },
@@ -3608,985 +3792,15 @@
         "actionExpression" : "'u'"
       },
       {
-        "keyCode" : 18,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "1",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'1'"
-      },
-      {
-        "keyCode" : 23,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'5'"
-      },
-      {
-        "keyCode" : 5,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|H_"
-      },
-      {
-        "keyCode" : 20,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'3'"
-      },
-      {
-        "keyCode" : 17,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'t'"
-      },
-      {
-        "keyCode" : 46,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|_RM"
-      },
-      {
-        "keyCode" : 50,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'`'"
-      },
-      {
-        "keyCode" : 25,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'9'"
-      },
-      {
-        "keyCode" : 3,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'f'"
-      },
-      {
-        "keyCode" : 12,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'Q'"
-      },
-      {
-        "keyCode" : 19,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'2'"
-      },
-      {
-        "keyCode" : 6,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'Z'"
-      },
-      {
-        "keyCode" : 35,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|YE"
-      },
-      {
-        "keyCode" : 27,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'_'"
-      },
-      {
-        "keyCode" : 35,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "H3|YE",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|E_"
-      },
-      {
-        "keyCode" : 31,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|YAE"
-      },
-      {
-        "keyCode" : 41,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : ":",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "':'"
-      },
-      {
-        "keyCode" : 45,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'n'"
-      },
-      {
-        "keyCode" : 50,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'~'"
-      },
-      {
-        "keyCode" : 44,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'\/'"
-      },
-      {
-        "keyCode" : 24,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'+'"
-      },
-      {
-        "keyCode" : 27,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "-",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'-'"
-      },
-      {
-        "keyCode" : 16,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != G_ && F != R_ ? H3|_G : H3|_GG",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != G_ && F != R_ ? H3|YO : H3|_G"
-      },
-      {
-        "keyCode" : 45,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != R_ ? H3|_R : H3|_K",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != R_ ? H3|U_ : H3|_R"
-      },
-      {
-        "keyCode" : 16,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != G_ && F != R_ ? H3|_G : H3|_GG",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != G_ && F != R_ ? H3|YO : H3|_G"
-      },
-      {
-        "keyCode" : 20,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "3",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'3'"
-      },
-      {
-        "keyCode" : 3,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|R_"
-      },
-      {
-        "keyCode" : 16,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'y'"
-      },
-      {
-        "keyCode" : 40,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'K'"
-      },
-      {
-        "keyCode" : 41,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "':'"
-      },
-      {
-        "keyCode" : 37,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'L'"
-      },
-      {
-        "keyCode" : 29,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : ")",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "')'"
-      },
-      {
-        "keyCode" : 5,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|H_"
-      },
-      {
-        "keyCode" : 39,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "\"",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'\"'"
-      },
-      {
-        "keyCode" : 0,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|M_"
-      },
-      {
-        "keyCode" : 32,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|_S : H3|_SS",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != G_ && F != R_ && F != B_ && F != S_ ? H3|YEO : H3|_S"
-      },
-      {
-        "keyCode" : 40,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|A_"
-      },
-      {
-        "keyCode" : 46,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'M'"
-      },
-      {
-        "keyCode" : 37,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'l'"
-      },
-      {
         "keyCode" : 47,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'.'"
-      },
-      {
-        "keyCode" : 30,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "}",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'}'"
-      },
-      {
-        "keyCode" : 2,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'d'"
-      },
-      {
-        "keyCode" : 25,
         "modifierFlags" : 0
       },
       {
+        "actionExpression" : "'.'",
         "labelData" : {
-          "fixedLabel" : "9",
+          "fixedLabel" : ".",
           "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'9'"
-      },
-      {
-        "keyCode" : 1,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|N_"
-      },
-      {
-        "keyCode" : 44,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "?",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'?'"
-      },
-      {
-        "keyCode" : 6,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|K_"
-      },
-      {
-        "keyCode" : 22,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'^'"
-      },
-      {
-        "keyCode" : 13,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'w'"
-      },
-      {
-        "keyCode" : 23,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "5",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'5'"
-      },
-      {
-        "keyCode" : 40,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|_RG"
-      },
-      {
-        "keyCode" : 39,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "''"
-      },
-      {
-        "keyCode" : 21,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'4'"
-      },
-      {
-        "keyCode" : 34,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'I'"
-      },
-      {
-        "keyCode" : 24,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "=",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'='"
-      },
-      {
-        "keyCode" : 31,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'O'"
-      },
-      {
-        "keyCode" : 17,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "H3|SS",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|S_"
-      },
-      {
-        "keyCode" : 19,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "@",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'@'"
-      },
-      {
-        "keyCode" : 15,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|GG"
-      },
-      {
-        "keyCode" : 18,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'!'"
-      },
-      {
-        "keyCode" : 4,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != N_ && F != R_ ? H3|_N : H3|_T",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != N_ && F != R_ ? H3|O_ : H3|_N"
-      },
-      {
-        "keyCode" : 45,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != R_ ? H3|_R : H3|_K",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != R_ ? H3|U_ : H3|_R"
-      },
-      {
-        "keyCode" : 8,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|C_"
-      },
-      {
-        "keyCode" : 94,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "_",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'_'"
-      },
-      {
-        "keyCode" : 7,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'x'"
-      },
-      {
-        "keyCode" : 29,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "')'"
-      },
-      {
-        "keyCode" : 25,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "(",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'('"
-      },
-      {
-        "keyCode" : 18,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'1'"
-      },
-      {
-        "keyCode" : 9,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|P_"
-      },
-      {
-        "keyCode" : 11,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != R_ && F != RB && F != B_ ? H3|_B : H3|_P",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != R_ && F != RB && F != B_ ? H3|YU : H3|_B"
-      },
-      {
-        "keyCode" : 33,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "[",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'['"
-      },
-      {
-        "keyCode" : 12,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'q'"
-      },
-      {
-        "keyCode" : 17,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'T'"
-      },
-      {
-        "keyCode" : 39,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "'",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "''"
-      },
-      {
-        "keyCode" : 0,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'a'"
-      },
-      {
-        "keyCode" : 38,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|EO"
-      },
-      {
-        "keyCode" : 21,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "$",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'$'"
-      },
-      {
-        "keyCode" : 10,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "±",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'±'"
-      },
-      {
-        "keyCode" : 14,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|DD"
-      },
-      {
-        "keyCode" : 15,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "H3|GG",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|G_"
-      },
-      {
-        "keyCode" : 8,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|C_"
-      },
-      {
-        "keyCode" : 38,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'j'"
-      },
-      {
-        "keyCode" : 44,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "\/",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'\/'"
-      },
-      {
-        "keyCode" : 28,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "8",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'8'"
-      },
-      {
-        "keyCode" : 32,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'U'"
-      },
-      {
-        "keyCode" : 26,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "7",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'7'"
-      },
-      {
-        "keyCode" : 28,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "*",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'*'"
-      },
-      {
-        "keyCode" : 47,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'>'"
-      },
-      {
-        "keyCode" : 20,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "#",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'#'"
-      },
-      {
-        "keyCode" : 43,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "<",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'<'"
-      },
-      {
-        "keyCode" : 93,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "|",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'|'"
-      },
-      {
-        "keyCode" : 20,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'#'"
-      },
-      {
-        "keyCode" : 12,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|BB"
-      },
-      {
-        "keyCode" : 1,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|N_"
-      },
-      {
-        "keyCode" : 22,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "6",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'6'"
-      },
-      {
-        "keyCode" : 28,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'*'"
-      },
-      {
-        "keyCode" : 94,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "_",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'_'"
-      },
-      {
-        "keyCode" : 35,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'p'"
-      },
-      {
-        "keyCode" : 30,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "]",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "']'"
-      },
-      {
-        "keyCode" : 42,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'|'"
-      },
-      {
-        "keyCode" : 37,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|_NJ"
-      },
-      {
-        "keyCode" : 30,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'}'"
-      },
-      {
-        "keyCode" : 4,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'h'"
-      },
-      {
-        "keyCode" : 27,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "_",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'_'"
-      },
-      {
-        "keyCode" : 9,
-        "modifierFlags" : 0
-      },
-      {
-        "actionExpression" : "H3|P_"
-      },
-      {
-        "keyCode" : 11,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|_RB"
-      },
-      {
-        "keyCode" : 1,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'s'"
-      },
-      {
-        "keyCode" : 13,
-        "modifierFlags" : 2
-      },
-      {
-        "actionExpression" : "H3|JJ"
-      },
-      {
-        "keyCode" : 34,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'i'"
-      },
-      {
-        "keyCode" : 93,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "¥",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'¥'"
-      },
-      {
-        "keyCode" : 29,
-        "modifierFlags" : 4
-      },
-      {
-        "actionExpression" : "'0'"
-      },
-      {
-        "keyCode" : 23,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "%",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'%'"
-      },
-      {
-        "keyCode" : 2,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'D'"
-      },
-      {
-        "keyCode" : 46,
-        "modifierFlags" : 0
-      },
-      {
-        "labelData" : {
-          "supplementaryExpression" : "!E || F && F != R_ && F != M_ ? H3|_M : H3|_D",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "!E || F && F != R_ && F != M_ ? H3|EU : H3|_M"
-      },
-      {
-        "keyCode" : 42,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "|",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'|'"
-      },
-      {
-        "keyCode" : 26,
-        "modifierFlags" : 2
-      },
-      {
-        "labelData" : {
-          "fixedLabel" : "&",
-          "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "'&'"
+        }
       },
       {
         "keyCode" : 31,
@@ -4596,18 +3810,293 @@
         "actionExpression" : "'o'"
       },
       {
-        "keyCode" : 38,
+        "keyCode" : 21,
         "modifierFlags" : 2
       },
       {
-        "actionExpression" : "H3|_BS"
+        "actionExpression" : "'$'",
+        "labelData" : {
+          "fixedLabel" : "$",
+          "fixedLabelType" : "normal"
+        }
       },
       {
-        "keyCode" : 7,
+        "keyCode" : 41,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "':'"
+      },
+      {
+        "keyCode" : 28,
         "modifierFlags" : 0
       },
       {
-        "actionExpression" : "H3|T_"
+        "actionExpression" : "'8'",
+        "labelData" : {
+          "fixedLabel" : "8",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 20,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'#'"
+      },
+      {
+        "keyCode" : 26,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'7'",
+        "labelData" : {
+          "fixedLabel" : "7",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 23,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'%'"
+      },
+      {
+        "keyCode" : 38,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|EO"
+      },
+      {
+        "keyCode" : 33,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'{'"
+      },
+      {
+        "keyCode" : 14,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'e'"
+      },
+      {
+        "keyCode" : 15,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|GG"
+      },
+      {
+        "keyCode" : 33,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'{'",
+        "labelData" : {
+          "fixedLabel" : "{",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 47,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'>'",
+        "labelData" : {
+          "fixedLabel" : ">",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 44,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "'\/'",
+        "labelData" : {
+          "fixedLabel" : "\/",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 3,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|R_"
+      },
+      {
+        "keyCode" : 40,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'K'"
+      },
+      {
+        "keyCode" : 4,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "!E || F && F != N_ && F != R_ ? H3|O_ : H3|_N",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != N_ && F != R_ ? H3|_N : H3|_T",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 17,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'T'"
+      },
+      {
+        "keyCode" : 9,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|P_"
+      },
+      {
+        "keyCode" : 6,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'Z'"
+      },
+      {
+        "keyCode" : 34,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'I'"
+      },
+      {
+        "keyCode" : 44,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'\/'"
+      },
+      {
+        "keyCode" : 28,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'*'"
+      },
+      {
+        "keyCode" : 34,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'i'"
+      },
+      {
+        "keyCode" : 42,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'|'"
+      },
+      {
+        "keyCode" : 45,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "!E || F && F != R_ ? H3|U_ : H3|_R",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != R_ ? H3|_R : H3|_K",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 37,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'l'"
+      },
+      {
+        "keyCode" : 14,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|DD"
+      },
+      {
+        "keyCode" : 27,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'_'"
+      },
+      {
+        "keyCode" : 34,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "!E || F && F != N_ && F != R_ && F != Q_ ? H3|YA : H3|_Q",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != N_ && F != R_ && F != Q_ ? H3|_Q : H3|_H",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 3,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|R_"
+      },
+      {
+        "keyCode" : 4,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|_NH"
+      },
+      {
+        "keyCode" : 3,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'F'"
+      },
+      {
+        "keyCode" : 16,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "!E || F && F != G_ && F != R_ ? H3|YO : H3|_G",
+        "labelData" : {
+          "supplementaryExpression" : "!E || F && F != G_ && F != R_ ? H3|_G : H3|_GG",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 30,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "']'",
+        "labelData" : {
+          "fixedLabel" : "]",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 15,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'r'"
       },
       {
         "keyCode" : 19,
@@ -4617,263 +4106,1442 @@
         "actionExpression" : "'@'"
       },
       {
-        "keyCode" : 15,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'R'"
-      },
-      {
-        "keyCode" : 9,
-        "modifierFlags" : 6
-      },
-      {
-        "actionExpression" : "'V'"
-      },
-      {
-        "keyCode" : 13,
+        "keyCode" : 1,
         "modifierFlags" : 0
       },
       {
+        "actionExpression" : "H3|N_"
+      },
+      {
+        "keyCode" : 25,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'('"
+      },
+      {
+        "keyCode" : 19,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'@'",
         "labelData" : {
-          "supplementaryExpression" : "H3|JJ",
+          "fixedLabel" : "@",
           "fixedLabelType" : "normal"
-        },
-        "actionExpression" : "H3|J_"
+        }
+      },
+      {
+        "keyCode" : 47,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'.'"
+      },
+      {
+        "keyCode" : 13,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'W'"
+      },
+      {
+        "keyCode" : 8,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|C_"
+      },
+      {
+        "keyCode" : 45,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'n'"
+      },
+      {
+        "keyCode" : 6,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|K_"
+      },
+      {
+        "keyCode" : 2,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "H3|Q_"
+      },
+      {
+        "keyCode" : 24,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'+'",
+        "labelData" : {
+          "fixedLabel" : "+",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 26,
+        "modifierFlags" : 6
+      },
+      {
+        "actionExpression" : "'&'"
+      },
+      {
+        "keyCode" : 7,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'x'"
+      },
+      {
+        "keyCode" : 16,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'y'"
+      },
+      {
+        "keyCode" : 20,
+        "modifierFlags" : 2
+      },
+      {
+        "actionExpression" : "'#'",
+        "labelData" : {
+          "fixedLabel" : "#",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 17,
+        "modifierFlags" : 0
+      },
+      {
+        "actionExpression" : "H3|S_",
+        "labelData" : {
+          "supplementaryExpression" : "H3|SS",
+          "fixedLabelType" : "normal"
+        }
+      },
+      {
+        "keyCode" : 20,
+        "modifierFlags" : 4
+      },
+      {
+        "actionExpression" : "'3'"
       }
     ],
-    "isSpecialLayout" : false
-  },
-  "outputProcessorData" : {
-    "doNotApplyFinalConversion" : false,
-    "shareLeadingAndTrailingRulesForVirtualJamo" : false,
-    "showTrailingAsLeading" : false,
-    "hangulSyllableConversionByExpressionMethod" : "none",
-    "regardCurrentStateAsZeroWhenCompositionFailed" : false,
-    "hangulAutomataRules" : [
-      0,
-      {
-        "fallbackState" : 0,
-        "expression" : "A|B|C ? 1 : 0"
-      },
-      1,
-      {
-        "fallbackState" : 0,
-        "description" : "초성과 중성이 모두 있을 때, 초성이 입력되면 다음 글자로. 중성과 종성이 모두 있을 때, 중성이 입력되면 다음 글자로. 그 외에는 현재 글자에 조합.",
-        "expression" : "A ? (D&&E ? 0 : 1) : B ? (E&&F ? 0 : 1) : C ? 1 : 0"
-      }
-    ],
-    "deleteKeyActions" : {
-      "tier3" : {
-        "secondaryAction" : "lastInputOfLeastSignificantJamo",
-        "enableReverseConsonantCarry" : false,
-        "primaryAction" : "lastInput",
-        "decomposePreviousHangulOnSecondaryAction" : false,
-        "decomposePreviousHangulOnPrimaryAction" : false,
-        "preDeletionDetectionMode" : "hangulComposing"
-      },
-      "tier1" : {
-        "secondaryAction" : "syllable",
-        "enableReverseConsonantCarry" : false,
-        "primaryAction" : "lastInput",
-        "decomposePreviousHangulOnSecondaryAction" : false,
-        "decomposePreviousHangulOnPrimaryAction" : false,
-        "preDeletionDetectionMode" : "hangulComposing"
-      },
-      "tier2" : {
-        "secondaryAction" : "lastInputOfLeastSignificantJamo",
-        "enableReverseConsonantCarry" : false,
-        "primaryAction" : "syllable",
-        "decomposePreviousHangulOnSecondaryAction" : false,
-        "decomposePreviousHangulOnPrimaryAction" : false,
-        "preDeletionDetectionMode" : "hangulComposing"
-      },
-      "tier4" : {
-        "secondaryAction" : "lastInputOfLeastSignificantJamo",
-        "enableReverseConsonantCarry" : false,
-        "primaryAction" : "lastInput",
-        "decomposePreviousHangulOnSecondaryAction" : false,
-        "decomposePreviousHangulOnPrimaryAction" : false,
-        "preDeletionDetectionMode" : "hangulComposing"
-      }
-    },
-    "conversionTargetForwardingMethod" : "none",
-    "shareLeadingAndTrailingRulesForJamoComposition" : false,
-    "jamoCompositionRules" : {
-      "trailing" : [
+    "supportsLargePad" : true,
+    "expressionForAdvancedKeys" : "0",
+    "expressionForBasicKeys" : "0",
+    "expressionOnInputStop" : "0",
+    "expressionOnCompositionEnd" : "0",
+    "largePadKeyboardData" : [
+      [
         {
-          "operandB" : 86,
-          "operandA" : 86
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 50
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 50
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        179,
         {
-          "operandB" : 138,
-          "operandA" : 36
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 18
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 18
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        66,
         {
-          "operandB" : 1,
-          "operandA" : 1
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 19
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 19
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        2,
         {
-          "operandB" : 109,
-          "operandA" : 109
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 20
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 20
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        118,
         {
-          "operandB" : 12,
-          "operandA" : 36
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 21
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 21
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        64,
         {
-          "operandB" : 86,
-          "operandA" : 51
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 23
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 23
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        65,
         {
-          "operandB" : 70,
-          "operandA" : 70
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 22
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 22
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        24,
         {
-          "operandB" : 86,
-          "operandA" : 36
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 26
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 26
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        51,
         {
-          "operandB" : 161,
-          "operandA" : 12
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 28
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 28
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        20,
         {
-          "operandB" : 109,
-          "operandA" : 36
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 25
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 25
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        58,
         {
-          "operandB" : 138,
-          "operandA" : 12
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 29
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 29
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        23,
         {
-          "operandB" : 161,
-          "operandA" : 161
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 27
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 27
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        171,
         {
-          "operandB" : 1,
-          "operandA" : 36
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 24
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 24
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        37,
         {
-          "operandB" : 36,
-          "operandA" : 36
-        },
-        176,
-        {
-          "operandB" : 70,
-          "operandA" : 36
-        },
-        47,
-        {
-          "operandB" : 109,
-          "operandA" : 1
-        },
-        7,
-        {
-          "operandB" : 109,
-          "operandA" : 86
-        },
-        94,
-        {
-          "operandB" : 138,
-          "operandA" : 138
-        },
-        185,
-        {
-          "operandB" : 12,
-          "operandA" : 12
-        },
-        177
+          "width" : 1.5,
+          "keyData" : {
+            "special" : {
+              "delete" : {
+
+              }
+            },
+            "kind" : "specialKey"
+          }
+        }
       ],
-      "vowel" : [
+      [
         {
-          "operandB" : 73,
-          "operandA" : 43
+          "width" : 1.5,
+          "keyData" : {
+            "special" : {
+              "tab" : {
+
+              }
+            },
+            "kind" : "specialKey"
+          }
         },
-        52,
         {
-          "operandB" : 1,
-          "operandA" : 21
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 12
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 12
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        22,
         {
-          "operandB" : 5,
-          "operandA" : 21
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 13
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 13
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        23,
         {
-          "operandB" : 11,
-          "operandA" : 43
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 14
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 14
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        46,
         {
-          "operandB" : 73,
-          "operandA" : 21
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 15
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 15
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        33,
         {
-          "operandB" : 5,
-          "operandA" : 5
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 17
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 17
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        10,
         {
-          "operandB" : 15,
-          "operandA" : 15
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 16
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 16
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        20,
         {
-          "operandB" : 73,
-          "operandA" : 64
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 32
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 32
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        71,
         {
-          "operandB" : 15,
-          "operandA" : 43
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 34
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 34
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        48
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 31
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 31
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 35
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 35
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 33
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 33
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 30
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 30
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 42
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 42
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        }
       ],
-      "leading" : [
+      [
         {
-          "operandB" : 1,
-          "operandA" : 1
+          "width" : 1.75,
+          "keyData" : {
+            "special" : {
+              "caps" : {
+
+              }
+            },
+            "kind" : "specialKey"
+          }
         },
-        2,
         {
-          "operandB" : 86,
-          "operandA" : 86
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 0
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 0
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        93,
         {
-          "operandB" : 161,
-          "operandA" : 161
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 1
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 1
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        165,
         {
-          "operandB" : 24,
-          "operandA" : 24
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 2
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 2
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        26,
         {
-          "operandB" : 109,
-          "operandA" : 109
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 3
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 3
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
         },
-        118
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 5
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 5
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 4
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 4
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 38
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 38
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 40
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 40
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 37
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 37
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 41
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 41
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 39
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 39
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "width" : 1.75,
+          "keyData" : {
+            "special" : {
+              "return" : {
+
+              }
+            },
+            "kind" : "specialKey"
+          }
+        }
+      ],
+      [
+        {
+          "width" : 2.25,
+          "keyData" : {
+            "special" : {
+              "shift" : {
+
+              }
+            },
+            "kind" : "specialKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 6
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 6
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 7
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 7
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 8
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 8
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 9
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 9
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 11
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 11
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 45
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 45
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 46
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 46
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 43
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 43
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 47
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 47
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "keyData" : {
+            "shift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 2,
+                  "keyCode" : 44
+                }
+              }
+            },
+            "allowsKeyFlick" : {
+              "true" : {
+
+              }
+            },
+            "noshift" : {
+              "mapped" : {
+                "_0" : {
+                  "modifierFlags" : 0,
+                  "keyCode" : 44
+                }
+              }
+            },
+            "kind" : "regularKey"
+          }
+        },
+        {
+          "width" : 2.25,
+          "keyData" : {
+            "special" : {
+              "shift" : {
+
+              }
+            },
+            "kind" : "specialKey"
+          }
+        }
+      ],
+      [
+
       ]
-    },
-    "composableHangulSyllableRange" : "any",
-    "composableHangulSyllableString" : "#H"
-  },
-  "outputProcessorLevel" : "basic"
+    ],
+    "expressionOnKeyboardChange" : "0",
+    "supportsPad" : true,
+    "preferredHardwareLayout" : "ansi"
+  }
 }
